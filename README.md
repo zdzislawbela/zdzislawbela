@@ -1,7 +1,7 @@
 ### Hi, I'm Zdzisław 👋
 
-AI-First Senior Full-Stack Engineer (TypeScript, React, Next.js) based in Wrocław.
-5+ years of commercial React; now I build the layer around the model:
+Full-Stack Engineer (TypeScript, React, Next.js) based in Wrocław.
+5+ years of commercial; now I build the layer around the model:
 agent harnesses, MCP tools, guardrails and evals.
 
 **What I'm building**
